@@ -7,23 +7,23 @@
 
 访问 [OpenCode 下载页](https://opencode.ai/zh/download) 下载 OpenCode，推荐你下载桌面版。
 
-![image.png](https://cloudflare-imgbed-84z.pages.dev/file/DC/1DkxaLFn.png)
+![image.png|600](https://cloudflare-imgbed-84z.pages.dev/file/DC/1DkxaLFn.png)
 
 根据你的电脑安装对应的版本，下载安装后会自动打开，这是打开后的页面：
 
-![image.png](https://cloudflare-imgbed-84z.pages.dev/file/DC/c3vo6Kue.png)
+![image.png|600](https://cloudflare-imgbed-84z.pages.dev/file/DC/c3vo6Kue.png)
 
 ## 设置
 
 可以切换模型：
 
-![屏幕截图 2026-05-28 165424.png](https://cloudflare-imgbed-84z.pages.dev/file/DC/fLIM5Utu.png)
+![屏幕截图 2026-05-28 165424.png|600](https://cloudflare-imgbed-84z.pages.dev/file/DC/fLIM5Utu.png)
 
 目前（5.28）OpenCode 提供了几种免费的模型：
 
-![image.png](https://cloudflare-imgbed-84z.pages.dev/file/DC/EHS3duJ9.png)
+![image.png|600](https://cloudflare-imgbed-84z.pages.dev/file/DC/EHS3duJ9.png)
 
-这几个模型对我们写毕业设计来说已经够用了。推荐选择 **DeepSeek** 和 **Mimo** 这两个免费的。如果你有其他 API 也可以添加，国外知名的 ChatGPT、Gemini、Claude 等。不建议使用中转站，仅仅是不建议。
+这几个模型对我们写毕业设计来说已经够用了。推荐选择 **DeepSeek** 和 **Mimo** 这两个免费的。如果你有其他 API 也可以添加，国外知名的 ChatGPT、Gemini、Claude 等。不建议使用中转站，仅仅是不建议。mimo推荐码![mimo推荐码|300](https://cloudflare-imgbed-84z.pages.dev/file/DC/u29xGg8L.jpg)
 
 # 开始
 
@@ -45,7 +45,7 @@
 
 出现以下界面或当前对话完成后：
 
-![IMG_20260528_172349.jpg](https://cloudflare-imgbed-84z.pages.dev/file/DC/koUYjTYb.jpg)
+![IMG_20260528_172349.jpg|600](https://cloudflare-imgbed-84z.pages.dev/file/DC/koUYjTYb.jpg)
 
 > 环境默认安装到 C 盘，不用担心。你可以事先说明安装路径，或者安装之后对 OpenCode 说 "帮我把路径改一下" 即可。
 
@@ -97,18 +97,17 @@ mysql -V
 
 ## 其他
 
-这里只提供个人建议。
+这里只提供个人建议。再次也提醒ai不只帮我们完成毕设还有其他便携日常生活的场景
 
 ### Skills
 
-OpenCode 的 Skills 是一些预置的技能指令，可以提升开发效率。推荐的 skills：
+ Skills 是一些预置的技能指令，可以提升开发效率。推荐的 skills：
 
-1. 生成 API 文档
-2. 代码审查
-3. 数据库表结构设计
-4. 单元测试生成
+1. using-superpower
+2. simple
+3. frontend-design
 
-（具体可根据项目需求在 OpenCode 中探索）
+（具体可根据项目需求探索）
 
 ### UI 设计
 
@@ -116,7 +115,7 @@ OpenCode 的 Skills 是一些预置的技能指令，可以提升开发效率。
 
 有条件的推荐：https://stitch.withgoogle.com/
 
-![image.png](https://cloudflare-imgbed-84z.pages.dev/file/DC/oVz8Th88.png)
+![image.png|600](https://cloudflare-imgbed-84z.pages.dev/file/DC/oVz8Th88.png)
 
 机场推荐（用于网络加速）：
 
